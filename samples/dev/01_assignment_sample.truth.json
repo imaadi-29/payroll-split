@@ -1,0 +1,41 @@
+{
+  "provider": "Assignment sample (Maple Street Bakery)",
+  "files": [
+    "01_assignment_sample.pdf",
+    "01_assignment_sample.xlsx",
+    "01_assignment_sample.csv"
+  ],
+  "expected_values": {
+    "gross": "9700.00",
+    "ee.fit": "870.00",
+    "ee.ss": "601.40",
+    "ee.medicare": "140.65",
+    "ee.sit": "388.00",
+    "ee.k401": "325.00",
+    "net": "7374.95",
+    "er.ss": "601.40",
+    "er.medicare": "140.65",
+    "er.futa": "58.20",
+    "er.suta": "261.90"
+  },
+  "bank": [
+    {
+      "date": "2026-12-22",
+      "description": "RETIRE401 CONTRIBUTION",
+      "amount": "-325.00",
+      "kind": "k401"
+    },
+    {
+      "date": "2026-12-18",
+      "description": "PAYPRO TAX",
+      "amount": "-3062.20",
+      "kind": "tax_all"
+    },
+    {
+      "date": "2026-12-18",
+      "description": "PAYPRO NET PAY",
+      "amount": "-7374.95",
+      "kind": "net"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+Payroll journal
+Company: Harbor Coffee Roasters Inc.
+Pay period: 12/01/2026 - 12/15/2026,Check date: 12/18/2026
+
+,Earnings,Employee taxes,,,,,Employee deductions,,Net pay,Employer taxes,,,,,Company contributions
+Employee,Gross earnings,Federal Income Tax,Social Security,Medicare,CA State Income Tax,CA SDI,401(k) Employee,Health Insurance,Net pay,Employer Social Security,Employer Medicare,FUTA,CA UI,CA ETT,401(k) Employer Match
+Priya Raman,7593.82,1101.10,470.82,110.11,356.91,83.53,455.63,120.00,4895.72,470.82,110.11,45.56,258.19,7.59,227.81
+James Carter,6398.30,415.89,396.69,92.78,223.94,70.38,383.90,85.00,4729.72,396.69,92.78,38.39,217.54,6.40,191.95
+Sofia Martinez,4525.37,493.27,280.57,65.62,194.59,49.78,135.76,150.00,3155.78,280.57,65.62,27.15,153.86,4.53,135.76
+Liam O'Connor,2237.73,192.44,138.74,32.45,55.94,24.62,111.89,120.00,1561.65,138.74,32.45,13.43,76.08,2.24,67.13
+Aisha Khan,3509.19,375.48,217.57,50.88,105.28,38.60,175.46,150.00,2395.92,217.57,50.88,21.06,119.31,3.51,105.28
+Noah Williams,3683.84,243.13,228.40,53.42,125.25,40.52,0.00,0.00,2993.12,228.40,53.42,22.10,125.25,3.68,0.00
+Totals,27948.25,2821.31,1732.79,405.26,1061.91,307.43,1262.64,625.00,19731.91,1732.79,405.26,167.69,950.23,27.95,727.93

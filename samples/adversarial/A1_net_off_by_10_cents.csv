@@ -1,0 +1,12 @@
+Employee,Gross pay,Federal income tax,Social Security,Medicare,State income tax,401(k),Net pay
+Priya Raman,4000.00,400.00,248.00,58.00,160.00,200.00,2934.00
+James Carter,3200.00,280.00,198.40,46.40,128.00,0.00,2547.30
+Sofia Martinez,2500.00,190.00,155.00,36.25,100.00,125.00,1893.75
+Total,9700.00,870.00,601.40,140.65,388.00,325.00,7375.05
+
+Employer tax,Amount
+Employer Social Security,601.40
+Employer Medicare,140.65
+Federal Unemployment (FUTA),58.20
+State Unemployment (SUTA),261.90
+Total,1062.15

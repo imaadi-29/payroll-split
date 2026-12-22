@@ -1,0 +1,39 @@
+{
+  "provider": "Blind B4 - generic PDF register (12 employees, 2 pages, employer columns inline)",
+  "files": [
+    "B4_pdf_landscape_two_pages.pdf"
+  ],
+  "expected_values": {
+    "gross": "63830.10",
+    "ee.fit": "7386.58",
+    "ee.ss": "3957.45",
+    "ee.medicare": "925.53",
+    "ee.sit": "2166.09",
+    "ee.k401": "2335.62",
+    "net": "47058.83",
+    "er.ss": "3957.45",
+    "er.medicare": "925.53",
+    "er.futa": "383.01",
+    "er.suta": "2170.22"
+  },
+  "bank": [
+    {
+      "date": "2026-12-18",
+      "description": "PAYROLL NET PAY",
+      "amount": "-47058.83",
+      "kind": "net"
+    },
+    {
+      "date": "2026-12-18",
+      "description": "PAYROLL TAX IMPOUND",
+      "amount": "-21871.86",
+      "kind": "tax_all"
+    },
+    {
+      "date": "2026-12-22",
+      "description": "401K CONTRIBUTION",
+      "amount": "-2335.62",
+      "kind": "k401"
+    }
+  ]
+}

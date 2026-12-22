@@ -1,0 +1,40 @@
+{
+  "provider": "Blind B6 - generic XLSX (Summary + Detail + Notes sheets)",
+  "files": [
+    "B6_xlsx_multi_sheet.xlsx"
+  ],
+  "expected_values": {
+    "gross": "30503.30",
+    "ee.fit": "2696.22",
+    "ee.ss": "1891.20",
+    "ee.medicare": "442.30",
+    "ee.sit": "944.32",
+    "ee.k401": "1142.29",
+    "net": "22996.97",
+    "er.ss": "1891.20",
+    "er.medicare": "442.30",
+    "er.futa": "183.02",
+    "er.suta": "1037.11",
+    "ee.other.health_insurance": "390.00"
+  },
+  "bank": [
+    {
+      "date": "2026-12-18",
+      "description": "PAYROLL NET PAY",
+      "amount": "-22996.97",
+      "kind": "net"
+    },
+    {
+      "date": "2026-12-18",
+      "description": "PAYROLL TAX IMPOUND",
+      "amount": "-9527.67",
+      "kind": "tax_all"
+    },
+    {
+      "date": "2026-12-22",
+      "description": "401K CONTRIBUTION",
+      "amount": "-1142.29",
+      "kind": "k401"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "provider": "Blind B1 - generic summary CSV (Current/YTD, $ and parentheses)",
+  "files": [
+    "B1_tall_csv_current_ytd.csv"
+  ],
+  "expected_values": {
+    "gross": "29303.17",
+    "ee.fit": "3584.66",
+    "ee.ss": "1816.80",
+    "ee.medicare": "424.89",
+    "ee.sit": "972.44",
+    "ee.k401": "1129.58",
+    "net": "21076.80",
+    "reimb": "122.00",
+    "er.ss": "1816.80",
+    "er.medicare": "424.89",
+    "er.futa": "175.82",
+    "er.suta": "996.31",
+    "er.k401": "698.44",
+    "ee.other.health_insurance": "420.00"
+  },
+  "bank": [
+    {
+      "date": "2026-12-24",
+      "description": "PAYROLL NET PAY",
+      "amount": "-21076.80",
+      "kind": "net"
+    },
+    {
+      "date": "2026-12-24",
+      "description": "PAYROLL TAX IMPOUND",
+      "amount": "-10212.61",
+      "kind": "tax_all"
+    },
+    {
+      "date": "2026-12-22",
+      "description": "401K CONTRIBUTION",
+      "amount": "-1828.02",
+      "kind": "k401_match"
+    }
+  ]
+}

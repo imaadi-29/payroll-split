@@ -1,0 +1,7 @@
+file                                           values  splits  notes
+S1_assignment_sample_scan.pdf                  4/11     0/3    ee.fit: wanted 870.00, got nothing; ee.ss: wanted 601.40, got nothing
+S1_assignment_sample_scan.png                  6/11     0/3    ee.fit: wanted 870.00, got nothing; ee.ss: wanted 601.40, got nothing
+S2_adp_style_scan.pdf                         12/13     1/3    ee.medicare: wanted 596.77, got nothing; split 'PAYROLL NET PAY': REVIEW; lines 6 vs expec
+S3_paychex_style_scan.pdf                     12/13     1/3    ee.sit: wanted 1,932.53, got 1,992.53; split 'PAYROLL NET PAY': REVIEW; lines 7 vs expecte
+
+TOTAL values exact: 34/48   splits correct: 2/12   wrong-but-trusted splits: 0

@@ -1,0 +1,34 @@
+{
+  "provider": "Blind B5 - generic CSV (semicolon, ONLY combined tax totals)",
+  "files": [
+    "B5_semicolon_combined_taxes.csv"
+  ],
+  "expected_values": {
+    "gross": "29617.77",
+    "agg.ee_taxes": "7343.18",
+    "ee.k401": "1110.32",
+    "ee.other.health_insurance": "150.00",
+    "net": "21014.27",
+    "agg.er_total": "3450.48"
+  },
+  "bank": [
+    {
+      "date": "2026-12-18",
+      "description": "PAYROLL NET",
+      "amount": "-21014.27",
+      "kind": "net"
+    },
+    {
+      "date": "2026-12-18",
+      "description": "TAX PAYMENT",
+      "amount": "-10793.66",
+      "kind": "tax_all"
+    },
+    {
+      "date": "2026-12-22",
+      "description": "401K",
+      "amount": "-1110.32",
+      "kind": "k401"
+    }
+  ]
+}

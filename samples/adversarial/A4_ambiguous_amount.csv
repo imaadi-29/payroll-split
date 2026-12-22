@@ -1,0 +1,9 @@
+Employee,Gross pay,Federal income tax,Social Security,Medicare,State income tax,Net pay
+Alex Doe,5000.00,500.00,310.00,72.50,200.00,3917.50
+Total,5000.00,500.00,310.00,72.50,200.00,3917.50
+
+Employer tax,Amount
+Employer Social Security,310.00
+Employer Medicare,72.50
+FUTA,30.00
+SUTA,670.00

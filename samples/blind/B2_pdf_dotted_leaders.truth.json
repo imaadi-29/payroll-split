@@ -1,0 +1,42 @@
+{
+  "provider": "Blind B2 - generic PDF journal (dotted leaders)",
+  "files": [
+    "B2_pdf_dotted_leaders.pdf"
+  ],
+  "expected_values": {
+    "gross": "39332.47",
+    "ee.fit": "5092.80",
+    "ee.ss": "2438.61",
+    "ee.medicare": "570.32",
+    "ee.sit": "1295.48",
+    "ee.k401": "1203.24",
+    "net": "27624.36",
+    "er.ss": "2438.61",
+    "er.medicare": "570.32",
+    "er.futa": "235.98",
+    "er.suta": "1337.30",
+    "er.k401": "738.16",
+    "ee.sdi": "432.66",
+    "ee.other.health_insurance": "675.00"
+  },
+  "bank": [
+    {
+      "date": "2026-12-31",
+      "description": "PAYROLL NET PAY",
+      "amount": "-27624.36",
+      "kind": "net"
+    },
+    {
+      "date": "2026-12-31",
+      "description": "PAYROLL TAX IMPOUND",
+      "amount": "-14412.08",
+      "kind": "tax_all"
+    },
+    {
+      "date": "2026-12-22",
+      "description": "401K CONTRIBUTION",
+      "amount": "-1203.24",
+      "kind": "k401"
+    }
+  ]
+}

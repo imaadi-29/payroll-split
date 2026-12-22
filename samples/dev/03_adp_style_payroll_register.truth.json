@@ -1,0 +1,41 @@
+{
+  "provider": "ADP (recreated payroll register)",
+  "files": [
+    "03_adp_style_payroll_register.pdf"
+  ],
+  "expected_values": {
+    "gross": "41156.09",
+    "ee.fit": "4615.46",
+    "ee.ss": "2551.67",
+    "ee.medicare": "596.77",
+    "ee.sit": "1336.53",
+    "ee.k401": "1550.76",
+    "net": "29884.90",
+    "er.ss": "2551.67",
+    "er.medicare": "596.77",
+    "er.futa": "246.93",
+    "er.suta": "1399.30",
+    "er.k401": "881.83",
+    "ee.other.health_insurance": "620.00"
+  },
+  "bank": [
+    {
+      "date": "2026-12-18",
+      "description": "PAYROLL NET PAY",
+      "amount": "-29884.90",
+      "kind": "net"
+    },
+    {
+      "date": "2026-12-18",
+      "description": "PAYROLL TAX IMPOUND",
+      "amount": "-13895.10",
+      "kind": "tax_all"
+    },
+    {
+      "date": "2026-12-22",
+      "description": "401K CONTRIBUTION",
+      "amount": "-1550.76",
+      "kind": "k401"
+    }
+  ]
+}

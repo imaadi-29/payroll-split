@@ -1,0 +1,596 @@
+[
+  {
+    "file": "B1_tall_csv_current_ytd.csv",
+    "provider": "Blind B1 - generic summary CSV (Current/YTD, $ and parentheses)",
+    "ext": "csv",
+    "values": {
+      "gross": {
+        "want": "29,303.17",
+        "got": "29,303.17",
+        "ok": true
+      },
+      "ee.fit": {
+        "want": "3,584.66",
+        "got": "3,584.66",
+        "ok": true
+      },
+      "ee.ss": {
+        "want": "1,816.80",
+        "got": "1,816.80",
+        "ok": true
+      },
+      "ee.medicare": {
+        "want": "424.89",
+        "got": "424.89",
+        "ok": true
+      },
+      "ee.sit": {
+        "want": "972.44",
+        "got": "972.44",
+        "ok": true
+      },
+      "ee.k401": {
+        "want": "1,129.58",
+        "got": "1,129.58",
+        "ok": true
+      },
+      "net": {
+        "want": "21,076.80",
+        "got": "21,076.80",
+        "ok": true
+      },
+      "reimb": {
+        "want": "122.00",
+        "got": "122.00",
+        "ok": true
+      },
+      "er.ss": {
+        "want": "1,816.80",
+        "got": "1,816.80",
+        "ok": true
+      },
+      "er.medicare": {
+        "want": "424.89",
+        "got": "424.89",
+        "ok": true
+      },
+      "er.futa": {
+        "want": "175.82",
+        "got": "175.82",
+        "ok": true
+      },
+      "er.suta": {
+        "want": "996.31",
+        "got": "996.31",
+        "ok": true
+      },
+      "er.k401": {
+        "want": "698.44",
+        "got": "698.44",
+        "ok": true
+      },
+      "ee.other.health_insurance": {
+        "want": "420.00",
+        "got": "420.00",
+        "ok": true
+      }
+    },
+    "problems": [],
+    "splits": [
+      {
+        "bank": "PAYROLL NET PAY -21076.80",
+        "kind": "net",
+        "status": "VERIFIED",
+        "correct": true,
+        "matched_as": "Net pay (employees' take-home)"
+      },
+      {
+        "bank": "PAYROLL TAX IMPOUND -10212.61",
+        "kind": "tax_all",
+        "status": "VERIFIED",
+        "correct": true,
+        "matched_as": "All payroll taxes (withheld from employees + employer's own)"
+      },
+      {
+        "bank": "401K CONTRIBUTION -1828.02",
+        "kind": "k401_match",
+        "status": "VERIFIED",
+        "correct": true,
+        "matched_as": "401(k) employee contributions + employer match"
+      }
+    ],
+    "values_ok": 14,
+    "values_total": 14,
+    "extras": [],
+    "blocking_checks": [],
+    "splits_ok": 3,
+    "splits_total": 3,
+    "trusted_wrong": 0
+  },
+  {
+    "file": "B2_pdf_dotted_leaders.pdf",
+    "provider": "Blind B2 - generic PDF journal (dotted leaders)",
+    "ext": "pdf",
+    "values": {
+      "gross": {
+        "want": "39,332.47",
+        "got": "39,332.47",
+        "ok": true
+      },
+      "ee.fit": {
+        "want": "5,092.80",
+        "got": "5,092.80",
+        "ok": true
+      },
+      "ee.ss": {
+        "want": "2,438.61",
+        "got": "2,438.61",
+        "ok": true
+      },
+      "ee.medicare": {
+        "want": "570.32",
+        "got": "570.32",
+        "ok": true
+      },
+      "ee.sit": {
+        "want": "1,295.48",
+        "got": "1,295.48",
+        "ok": true
+      },
+      "ee.k401": {
+        "want": "1,203.24",
+        "got": "1,203.24",
+        "ok": true
+      },
+      "net": {
+        "want": "27,624.36",
+        "got": "27,624.36",
+        "ok": true
+      },
+      "er.ss": {
+        "want": "2,438.61",
+        "got": "2,438.61",
+        "ok": true
+      },
+      "er.medicare": {
+        "want": "570.32",
+        "got": "570.32",
+        "ok": true
+      },
+      "er.futa": {
+        "want": "235.98",
+        "got": "235.98",
+        "ok": true
+      },
+      "er.suta": {
+        "want": "1,337.30",
+        "got": "1,337.30",
+        "ok": true
+      },
+      "er.k401": {
+        "want": "738.16",
+        "got": "738.16",
+        "ok": true
+      },
+      "ee.sdi": {
+        "want": "432.66",
+        "got": "432.66",
+        "ok": true
+      },
+      "ee.other.health_insurance": {
+        "want": "675.00",
+        "got": "675.00",
+        "ok": true
+      }
+    },
+    "problems": [],
+    "splits": [
+      {
+        "bank": "PAYROLL NET PAY -27624.36",
+        "kind": "net",
+        "status": "VERIFIED",
+        "correct": true,
+        "matched_as": "Net pay (employees' take-home)"
+      },
+      {
+        "bank": "PAYROLL TAX IMPOUND -14412.08",
+        "kind": "tax_all",
+        "status": "VERIFIED",
+        "correct": true,
+        "matched_as": "All payroll taxes (withheld from employees + employer's own)"
+      },
+      {
+        "bank": "401K CONTRIBUTION -1203.24",
+        "kind": "k401",
+        "status": "VERIFIED",
+        "correct": true,
+        "matched_as": "401(k) employee contributions"
+      }
+    ],
+    "values_ok": 14,
+    "values_total": 14,
+    "extras": [],
+    "blocking_checks": [],
+    "splits_ok": 3,
+    "splits_total": 3,
+    "trusted_wrong": 0
+  },
+  {
+    "file": "B3_xlsx_transposed_abbrev.xlsx",
+    "provider": "Blind B3 - generic XLSX (transposed, abbreviations, spacer columns)",
+    "ext": "xlsx",
+    "values": {
+      "gross": {
+        "want": "18,905.85",
+        "got": "18,905.85",
+        "ok": true
+      },
+      "ee.fit": {
+        "want": "2,001.56",
+        "got": null,
+        "ok": false
+      },
+      "ee.ss": {
+        "want": "1,172.16",
+        "got": "1,172.16",
+        "ok": true
+      },
+      "ee.medicare": {
+        "want": "274.14",
+        "got": "274.14",
+        "ok": true
+      },
+      "ee.sit": {
+        "want": "598.30",
+        "got": null,
+        "ok": false
+      },
+      "ee.k401": {
+        "want": "97.09",
+        "got": "97.09",
+        "ok": true
+      },
+      "net": {
+        "want": "14,472.60",
+        "got": "14,472.60",
+        "ok": true
+      },
+      "er.ss": {
+        "want": "1,172.16",
+        "got": "1,172.16",
+        "ok": true
+      },
+      "er.medicare": {
+        "want": "274.14",
+        "got": "274.14",
+        "ok": true
+      },
+      "er.futa": {
+        "want": "113.43",
+        "got": "113.43",
+        "ok": true
+      },
+      "er.suta": {
+        "want": "642.80",
+        "got": "642.80",
+        "ok": true
+      },
+      "er.k401": {
+        "want": "58.25",
+        "got": "58.25",
+        "ok": true
+      },
+      "ee.other.health_insurance": {
+        "want": "290.00",
+        "got": "290.00",
+        "ok": true
+      }
+    },
+    "problems": [
+      "ee.fit: wanted 2,001.56, got nothing",
+      "ee.sit: wanted 598.30, got nothing",
+      "split 'PAYROLL NET PAY': REVIEW; lines 5 vs expected 7",
+      "split 'PAYROLL TAX IMPOUND': FAILED; no split produced"
+    ],
+    "splits": [
+      {
+        "bank": "PAYROLL NET PAY -14472.60",
+        "kind": "net",
+        "status": "REVIEW",
+        "correct": false,
+        "matched_as": "Net pay (employees' take-home)"
+      },
+      {
+        "bank": "PAYROLL TAX IMPOUND -6248.69",
+        "kind": "tax_all",
+        "status": "FAILED",
+        "correct": false,
+        "matched_as": null
+      },
+      {
+        "bank": "401K CONTRIBUTION -97.09",
+        "kind": "k401",
+        "status": "REVIEW",
+        "correct": true,
+        "matched_as": "401(k) employee contributions"
+      }
+    ],
+    "values_ok": 11,
+    "values_total": 13,
+    "extras": [],
+    "blocking_checks": [
+      "Gross pay minus deductions does NOT equal net pay"
+    ],
+    "splits_ok": 1,
+    "splits_total": 3,
+    "trusted_wrong": 0
+  },
+  {
+    "file": "B4_pdf_landscape_two_pages.pdf",
+    "provider": "Blind B4 - generic PDF register (12 employees, 2 pages, employer columns inline)",
+    "ext": "pdf",
+    "values": {
+      "gross": {
+        "want": "63,830.10",
+        "got": "63,830.10",
+        "ok": true
+      },
+      "ee.fit": {
+        "want": "7,386.58",
+        "got": "7,386.58",
+        "ok": true
+      },
+      "ee.ss": {
+        "want": "3,957.45",
+        "got": "3,957.45",
+        "ok": true
+      },
+      "ee.medicare": {
+        "want": "925.53",
+        "got": "925.53",
+        "ok": true
+      },
+      "ee.sit": {
+        "want": "2,166.09",
+        "got": null,
+        "ok": false
+      },
+      "ee.k401": {
+        "want": "2,335.62",
+        "got": "2,335.62",
+        "ok": true
+      },
+      "net": {
+        "want": "47,058.83",
+        "got": "47,058.83",
+        "ok": true
+      },
+      "er.ss": {
+        "want": "3,957.45",
+        "got": "3,957.45",
+        "ok": true
+      },
+      "er.medicare": {
+        "want": "925.53",
+        "got": "925.53",
+        "ok": true
+      },
+      "er.futa": {
+        "want": "383.01",
+        "got": "383.01",
+        "ok": true
+      },
+      "er.suta": {
+        "want": "2,170.22",
+        "got": "2,170.22",
+        "ok": true
+      }
+    },
+    "problems": [
+      "ee.sit: wanted 2,166.09, got nothing",
+      "split 'PAYROLL NET PAY': REVIEW; lines 5 vs expected 6",
+      "split 'PAYROLL TAX IMPOUND': FAILED; no split produced"
+    ],
+    "splits": [
+      {
+        "bank": "PAYROLL NET PAY -47058.83",
+        "kind": "net",
+        "status": "REVIEW",
+        "correct": false,
+        "matched_as": "Net pay (employees' take-home)"
+      },
+      {
+        "bank": "PAYROLL TAX IMPOUND -21871.86",
+        "kind": "tax_all",
+        "status": "FAILED",
+        "correct": false,
+        "matched_as": null
+      },
+      {
+        "bank": "401K CONTRIBUTION -2335.62",
+        "kind": "k401",
+        "status": "REVIEW",
+        "correct": true,
+        "matched_as": "401(k) employee contributions"
+      }
+    ],
+    "values_ok": 10,
+    "values_total": 11,
+    "extras": [],
+    "blocking_checks": [
+      "Gross pay minus deductions does NOT equal net pay",
+      "12 employee row(s) do not add up"
+    ],
+    "splits_ok": 1,
+    "splits_total": 3,
+    "trusted_wrong": 0
+  },
+  {
+    "file": "B5_semicolon_combined_taxes.csv",
+    "provider": "Blind B5 - generic CSV (semicolon, ONLY combined tax totals)",
+    "ext": "csv",
+    "values": {
+      "gross": {
+        "want": "29,617.77",
+        "got": "29,617.77",
+        "ok": true
+      },
+      "agg.ee_taxes": {
+        "want": "7,343.18",
+        "got": "7,343.18",
+        "ok": true
+      },
+      "ee.k401": {
+        "want": "1,110.32",
+        "got": "1,110.32",
+        "ok": true
+      },
+      "ee.other.health_insurance": {
+        "want": "150.00",
+        "got": "150.00",
+        "ok": true
+      },
+      "net": {
+        "want": "21,014.27",
+        "got": "21,014.27",
+        "ok": true
+      },
+      "agg.er_total": {
+        "want": "3,450.48",
+        "got": "3,450.48",
+        "ok": true
+      }
+    },
+    "problems": [],
+    "splits": [
+      {
+        "bank": "PAYROLL NET -21014.27",
+        "kind": "net",
+        "status": "REVIEW",
+        "correct": true,
+        "matched_as": "Net pay (employees' take-home)"
+      },
+      {
+        "bank": "TAX PAYMENT -10793.66",
+        "kind": "tax_all",
+        "status": "REVIEW",
+        "correct": true,
+        "matched_as": "All payroll taxes (withheld from employees + employer's own)"
+      },
+      {
+        "bank": "401K -1110.32",
+        "kind": "k401",
+        "status": "REVIEW",
+        "correct": true,
+        "matched_as": "401(k) employee contributions"
+      }
+    ],
+    "values_ok": 6,
+    "values_total": 6,
+    "extras": [],
+    "blocking_checks": [
+      "5 employee row(s) do not add up"
+    ],
+    "splits_ok": 3,
+    "splits_total": 3,
+    "trusted_wrong": 0
+  },
+  {
+    "file": "B6_xlsx_multi_sheet.xlsx",
+    "provider": "Blind B6 - generic XLSX (Summary + Detail + Notes sheets)",
+    "ext": "xlsx",
+    "values": {
+      "gross": {
+        "want": "30,503.30",
+        "got": "30,503.30",
+        "ok": true
+      },
+      "ee.fit": {
+        "want": "2,696.22",
+        "got": "2,696.22",
+        "ok": true
+      },
+      "ee.ss": {
+        "want": "1,891.20",
+        "got": "1,891.20",
+        "ok": true
+      },
+      "ee.medicare": {
+        "want": "442.30",
+        "got": "442.30",
+        "ok": true
+      },
+      "ee.sit": {
+        "want": "944.32",
+        "got": "944.32",
+        "ok": true
+      },
+      "ee.k401": {
+        "want": "1,142.29",
+        "got": "1,142.29",
+        "ok": true
+      },
+      "net": {
+        "want": "22,996.97",
+        "got": "22,996.97",
+        "ok": true
+      },
+      "er.ss": {
+        "want": "1,891.20",
+        "got": "1,891.20",
+        "ok": true
+      },
+      "er.medicare": {
+        "want": "442.30",
+        "got": "442.30",
+        "ok": true
+      },
+      "er.futa": {
+        "want": "183.02",
+        "got": "183.02",
+        "ok": true
+      },
+      "er.suta": {
+        "want": "1,037.11",
+        "got": "1,037.11",
+        "ok": true
+      },
+      "ee.other.health_insurance": {
+        "want": "390.00",
+        "got": "390.00",
+        "ok": true
+      }
+    },
+    "problems": [],
+    "splits": [
+      {
+        "bank": "PAYROLL NET PAY -22996.97",
+        "kind": "net",
+        "status": "VERIFIED",
+        "correct": true,
+        "matched_as": "Net pay (employees' take-home)"
+      },
+      {
+        "bank": "PAYROLL TAX IMPOUND -9527.67",
+        "kind": "tax_all",
+        "status": "VERIFIED",
+        "correct": true,
+        "matched_as": "All payroll taxes (withheld from employees + employer's own)"
+      },
+      {
+        "bank": "401K CONTRIBUTION -1142.29",
+        "kind": "k401",
+        "status": "VERIFIED",
+        "correct": true,
+        "matched_as": "401(k) employee contributions"
+      }
+    ],
+    "values_ok": 12,
+    "values_total": 12,
+    "extras": [],
+    "blocking_checks": [],
+    "splits_ok": 3,
+    "splits_total": 3,
+    "trusted_wrong": 0
+  }
+]

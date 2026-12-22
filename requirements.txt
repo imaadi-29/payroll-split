@@ -1,0 +1,9 @@
+streamlit>=1.40
+pandas>=2.0
+openpyxl>=3.1
+pdfplumber>=0.11
+python-dateutil>=2.9
+pillow>=10
+pytesseract>=0.3      # optional: only for scanned documents (also needs the Tesseract program installed)
+reportlab>=4.0        # only to regenerate the test documents (tools/)
+pytest>=8             # only to run the tests

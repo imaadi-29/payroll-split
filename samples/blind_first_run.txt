@@ -1,0 +1,9 @@
+file                                           values  splits  notes
+B1_tall_csv_current_ytd.csv                   14/14     3/3    all exact
+B2_pdf_dotted_leaders.pdf                     14/14     3/3    all exact
+B3_xlsx_transposed_abbrev.xlsx                11/13     1/3    ee.fit: wanted 2,001.56, got nothing; ee.sit: wanted 598.30, got nothing
+B4_pdf_landscape_two_pages.pdf                10/14     1/3    ee.sit: wanted 2,166.09, got nothing; er.k401: wanted 0.00, got nothing
+B5_semicolon_combined_taxes.csv                6/6      3/3    all exact
+B6_xlsx_multi_sheet.xlsx                      12/13     3/3    er.k401: wanted 703.52, got nothing
+
+TOTAL values exact: 67/74   splits correct: 14/18   wrong-but-trusted splits: 0

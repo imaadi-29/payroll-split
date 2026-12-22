@@ -1,0 +1,41 @@
+{
+  "provider": "Blind B3 - generic XLSX (transposed, abbreviations, spacer columns)",
+  "files": [
+    "B3_xlsx_transposed_abbrev.xlsx"
+  ],
+  "expected_values": {
+    "gross": "18905.85",
+    "ee.fit": "2001.56",
+    "ee.ss": "1172.16",
+    "ee.medicare": "274.14",
+    "ee.sit": "598.30",
+    "ee.k401": "97.09",
+    "net": "14472.60",
+    "er.ss": "1172.16",
+    "er.medicare": "274.14",
+    "er.futa": "113.43",
+    "er.suta": "642.80",
+    "er.k401": "58.25",
+    "ee.other.health_insurance": "290.00"
+  },
+  "bank": [
+    {
+      "date": "2026-12-17",
+      "description": "PAYROLL NET PAY",
+      "amount": "-14472.60",
+      "kind": "net"
+    },
+    {
+      "date": "2026-12-17",
+      "description": "PAYROLL TAX IMPOUND",
+      "amount": "-6248.69",
+      "kind": "tax_all"
+    },
+    {
+      "date": "2026-12-22",
+      "description": "401K CONTRIBUTION",
+      "amount": "-97.09",
+      "kind": "k401"
+    }
+  ]
+}

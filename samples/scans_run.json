@@ -1,0 +1,437 @@
+[
+  {
+    "file": "S1_assignment_sample_scan.pdf",
+    "provider": "Scan of the assignment sample (simulated: image-only PDF + PNG, 150 dpi, slight rotation, noise)",
+    "ext": "pdf",
+    "values": {
+      "gross": {
+        "want": "9,700.00",
+        "got": "9,700.00",
+        "ok": true
+      },
+      "ee.fit": {
+        "want": "870.00",
+        "got": null,
+        "ok": false
+      },
+      "ee.ss": {
+        "want": "601.40",
+        "got": null,
+        "ok": false
+      },
+      "ee.medicare": {
+        "want": "140.65",
+        "got": "440.65",
+        "ok": false
+      },
+      "ee.sit": {
+        "want": "388.00",
+        "got": null,
+        "ok": false
+      },
+      "ee.k401": {
+        "want": "325.00",
+        "got": null,
+        "ok": false
+      },
+      "net": {
+        "want": "7,374.95",
+        "got": "7,374.95",
+        "ok": true
+      },
+      "er.ss": {
+        "want": "601.40",
+        "got": null,
+        "ok": false
+      },
+      "er.medicare": {
+        "want": "140.65",
+        "got": "140.65",
+        "ok": true
+      },
+      "er.futa": {
+        "want": "58.20",
+        "got": "58.20",
+        "ok": true
+      },
+      "er.suta": {
+        "want": "261.90",
+        "got": null,
+        "ok": false
+      }
+    },
+    "problems": [
+      "ee.fit: wanted 870.00, got nothing",
+      "ee.ss: wanted 601.40, got nothing",
+      "ee.medicare: wanted 140.65, got 440.65",
+      "ee.sit: wanted 388.00, got nothing",
+      "ee.k401: wanted 325.00, got nothing",
+      "er.ss: wanted 601.40, got nothing",
+      "er.suta: wanted 261.90, got nothing",
+      "split 'RETIRE401 CONTRIBUTION': FAILED; no split produced",
+      "split 'PAYPRO TAX': FAILED; no split produced",
+      "split 'PAYPRO NET PAY': REVIEW; lines 2 vs expected 6"
+    ],
+    "splits": [
+      {
+        "bank": "RETIRE401 CONTRIBUTION -325.00",
+        "kind": "k401",
+        "status": "FAILED",
+        "correct": false,
+        "matched_as": null
+      },
+      {
+        "bank": "PAYPRO TAX -3062.20",
+        "kind": "tax_all",
+        "status": "FAILED",
+        "correct": false,
+        "matched_as": null
+      },
+      {
+        "bank": "PAYPRO NET PAY -7374.95",
+        "kind": "net",
+        "status": "REVIEW",
+        "correct": false,
+        "matched_as": "Net pay (employees' take-home)"
+      }
+    ],
+    "values_ok": 4,
+    "values_total": 11,
+    "extras": [],
+    "blocking_checks": [
+      "Gross pay minus deductions does NOT equal net pay",
+      "1 employee row(s) do not add up",
+      "A totals figure does not match the employee rows"
+    ],
+    "splits_ok": 0,
+    "splits_total": 3,
+    "trusted_wrong": 0
+  },
+  {
+    "file": "S1_assignment_sample_scan.png",
+    "provider": "Scan of the assignment sample (simulated: image-only PDF + PNG, 150 dpi, slight rotation, noise)",
+    "ext": "png",
+    "values": {
+      "gross": {
+        "want": "9,700.00",
+        "got": "9,700.00",
+        "ok": true
+      },
+      "ee.fit": {
+        "want": "870.00",
+        "got": null,
+        "ok": false
+      },
+      "ee.ss": {
+        "want": "601.40",
+        "got": null,
+        "ok": false
+      },
+      "ee.medicare": {
+        "want": "140.65",
+        "got": "440.65",
+        "ok": false
+      },
+      "ee.sit": {
+        "want": "388.00",
+        "got": null,
+        "ok": false
+      },
+      "ee.k401": {
+        "want": "325.00",
+        "got": null,
+        "ok": false
+      },
+      "net": {
+        "want": "7,374.95",
+        "got": "7,374.95",
+        "ok": true
+      },
+      "er.ss": {
+        "want": "601.40",
+        "got": "601.40",
+        "ok": true
+      },
+      "er.medicare": {
+        "want": "140.65",
+        "got": "140.65",
+        "ok": true
+      },
+      "er.futa": {
+        "want": "58.20",
+        "got": "58.20",
+        "ok": true
+      },
+      "er.suta": {
+        "want": "261.90",
+        "got": "261.90",
+        "ok": true
+      }
+    },
+    "problems": [
+      "ee.fit: wanted 870.00, got nothing",
+      "ee.ss: wanted 601.40, got nothing",
+      "ee.medicare: wanted 140.65, got 440.65",
+      "ee.sit: wanted 388.00, got nothing",
+      "ee.k401: wanted 325.00, got nothing",
+      "split 'RETIRE401 CONTRIBUTION': FAILED; no split produced",
+      "split 'PAYPRO TAX': FAILED; no split produced",
+      "split 'PAYPRO NET PAY': REVIEW; lines 2 vs expected 6"
+    ],
+    "splits": [
+      {
+        "bank": "RETIRE401 CONTRIBUTION -325.00",
+        "kind": "k401",
+        "status": "FAILED",
+        "correct": false,
+        "matched_as": null
+      },
+      {
+        "bank": "PAYPRO TAX -3062.20",
+        "kind": "tax_all",
+        "status": "FAILED",
+        "correct": false,
+        "matched_as": null
+      },
+      {
+        "bank": "PAYPRO NET PAY -7374.95",
+        "kind": "net",
+        "status": "REVIEW",
+        "correct": false,
+        "matched_as": "Net pay (employees' take-home)"
+      }
+    ],
+    "values_ok": 6,
+    "values_total": 11,
+    "extras": [],
+    "blocking_checks": [
+      "Gross pay minus deductions does NOT equal net pay",
+      "1 employee row(s) do not add up",
+      "A totals figure does not match the employee rows"
+    ],
+    "splits_ok": 0,
+    "splits_total": 3,
+    "trusted_wrong": 0
+  },
+  {
+    "file": "S2_adp_style_scan.pdf",
+    "provider": "Scan of the ADP-style register (simulated)",
+    "ext": "pdf",
+    "values": {
+      "gross": {
+        "want": "41,156.09",
+        "got": "41,156.09",
+        "ok": true
+      },
+      "ee.fit": {
+        "want": "4,615.46",
+        "got": "4,615.46",
+        "ok": true
+      },
+      "ee.ss": {
+        "want": "2,551.67",
+        "got": "2,551.67",
+        "ok": true
+      },
+      "ee.medicare": {
+        "want": "596.77",
+        "got": null,
+        "ok": false
+      },
+      "ee.sit": {
+        "want": "1,336.53",
+        "got": "1,336.53",
+        "ok": true
+      },
+      "ee.k401": {
+        "want": "1,550.76",
+        "got": "1,550.76",
+        "ok": true
+      },
+      "net": {
+        "want": "29,884.90",
+        "got": "29,884.90",
+        "ok": true
+      },
+      "er.ss": {
+        "want": "2,551.67",
+        "got": "2,551.67",
+        "ok": true
+      },
+      "er.medicare": {
+        "want": "596.77",
+        "got": "596.77",
+        "ok": true
+      },
+      "er.futa": {
+        "want": "246.93",
+        "got": "246.93",
+        "ok": true
+      },
+      "er.suta": {
+        "want": "1,399.30",
+        "got": "1,399.30",
+        "ok": true
+      },
+      "er.k401": {
+        "want": "881.83",
+        "got": "881.83",
+        "ok": true
+      },
+      "ee.other.health_insurance": {
+        "want": "620.00",
+        "got": "620.00",
+        "ok": true
+      }
+    },
+    "problems": [
+      "ee.medicare: wanted 596.77, got nothing",
+      "split 'PAYROLL NET PAY': REVIEW; lines 6 vs expected 7",
+      "split 'PAYROLL TAX IMPOUND': FAILED; no split produced"
+    ],
+    "splits": [
+      {
+        "bank": "PAYROLL NET PAY -29884.90",
+        "kind": "net",
+        "status": "REVIEW",
+        "correct": false,
+        "matched_as": "Net pay (employees' take-home)"
+      },
+      {
+        "bank": "PAYROLL TAX IMPOUND -13895.10",
+        "kind": "tax_all",
+        "status": "FAILED",
+        "correct": false,
+        "matched_as": null
+      },
+      {
+        "bank": "401K CONTRIBUTION -1550.76",
+        "kind": "k401",
+        "status": "REVIEW",
+        "correct": true,
+        "matched_as": "401(k) employee contributions"
+      }
+    ],
+    "values_ok": 12,
+    "values_total": 13,
+    "extras": [],
+    "blocking_checks": [
+      "Gross pay minus deductions does NOT equal net pay",
+      "6 employee row(s) do not add up",
+      "A totals figure does not match the employee rows"
+    ],
+    "splits_ok": 1,
+    "splits_total": 3,
+    "trusted_wrong": 0
+  },
+  {
+    "file": "S3_paychex_style_scan.pdf",
+    "provider": "Scan of the Paychex-style journal (simulated)",
+    "ext": "pdf",
+    "values": {
+      "gross": {
+        "want": "59,351.27",
+        "got": "59,351.27",
+        "ok": true
+      },
+      "ee.fit": {
+        "want": "8,013.68",
+        "got": "8,013.68",
+        "ok": true
+      },
+      "ee.ss": {
+        "want": "3,679.78",
+        "got": "3,679.78",
+        "ok": true
+      },
+      "ee.medicare": {
+        "want": "860.60",
+        "got": "860.60",
+        "ok": true
+      },
+      "ee.sit": {
+        "want": "1,932.53",
+        "got": "1,992.53",
+        "ok": false
+      },
+      "ee.k401": {
+        "want": "1,867.35",
+        "got": "1,867.35",
+        "ok": true
+      },
+      "net": {
+        "want": "42,082.33",
+        "got": "42,082.33",
+        "ok": true
+      },
+      "er.ss": {
+        "want": "3,679.78",
+        "got": "3,679.78",
+        "ok": true
+      },
+      "er.medicare": {
+        "want": "860.60",
+        "got": "860.60",
+        "ok": true
+      },
+      "er.futa": {
+        "want": "356.10",
+        "got": "356.10",
+        "ok": true
+      },
+      "er.suta": {
+        "want": "2,017.95",
+        "got": "2,017.95",
+        "ok": true
+      },
+      "er.k401": {
+        "want": "1,399.40",
+        "got": "1,399.40",
+        "ok": true
+      },
+      "ee.other.health_insurance": {
+        "want": "915.00",
+        "got": "915.00",
+        "ok": true
+      }
+    },
+    "problems": [
+      "ee.sit: wanted 1,932.53, got 1,992.53",
+      "split 'PAYROLL NET PAY': REVIEW; lines 7 vs expected 7",
+      "split 'PAYROLL TAX IMPOUND': FAILED; no split produced"
+    ],
+    "splits": [
+      {
+        "bank": "PAYROLL NET PAY -42082.33",
+        "kind": "net",
+        "status": "REVIEW",
+        "correct": false,
+        "matched_as": "Net pay (employees' take-home)"
+      },
+      {
+        "bank": "PAYROLL TAX IMPOUND -21401.02",
+        "kind": "tax_all",
+        "status": "FAILED",
+        "correct": false,
+        "matched_as": null
+      },
+      {
+        "bank": "401K CONTRIBUTION -3266.75",
+        "kind": "k401_match",
+        "status": "REVIEW",
+        "correct": true,
+        "matched_as": "401(k) employee contributions + employer match"
+      }
+    ],
+    "values_ok": 12,
+    "values_total": 13,
+    "extras": [],
+    "blocking_checks": [
+      "Gross pay minus deductions does NOT equal net pay",
+      "Stated 'employee taxes' total does not match the individual taxes"
+    ],
+    "splits_ok": 1,
+    "splits_total": 3,
+    "trusted_wrong": 0
+  }
+]

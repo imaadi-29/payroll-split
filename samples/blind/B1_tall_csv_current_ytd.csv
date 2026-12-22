@@ -1,0 +1,21 @@
+Payroll Summary Report,,
+Employer: Northwind Cycles Co.,Pay Date: 12/24/2026,
+,Current,YTD
+EARNINGS,,
+Total Gross Wages,"$29,303.17","$703,373.21"
+Expense Reimbursements,$122.00,"$3,025.13"
+EMPLOYEE WITHHOLDINGS,,
+Federal Income Tax,"($3,584.66)","($86,128.97)"
+Social Security Tax,"($1,816.80)","($43,700.33)"
+Medicare Tax,($424.89),"($10,294.49)"
+State Income Tax,($972.44),"($23,435.69)"
+401(k) Employee Contribution,"($1,129.58)","($27,207.05)"
+Health Insurance Premium,($420.00),"($10,177.13)"
+NET PAY,,
+Net Pay (Checks and Direct Deposit),"$21,076.80","$505,940.33"
+EMPLOYER COSTS,,
+Employer Social Security,"$1,816.80","$43,700.33"
+Employer Medicare,$424.89,"$10,294.49"
+Federal Unemployment Tax,$175.82,"$4,316.81"
+State Unemployment Tax,$996.31,"$24,008.57"
+Employer 401(k) Match,$698.44,"$16,859.69"

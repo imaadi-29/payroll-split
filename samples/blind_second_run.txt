@@ -1,0 +1,9 @@
+file                                           values  splits  notes
+B1_tall_csv_current_ytd.csv                   14/14     3/3    all exact
+B2_pdf_dotted_leaders.pdf                     14/14     3/3    all exact
+B3_xlsx_transposed_abbrev.xlsx                13/13     3/3    all exact
+B4_pdf_landscape_two_pages.pdf                11/11     3/3    all exact
+B5_semicolon_combined_taxes.csv                6/6      3/3    all exact
+B6_xlsx_multi_sheet.xlsx                      12/12     3/3    all exact
+
+TOTAL values exact: 70/70   splits correct: 18/18   wrong-but-trusted splits: 0

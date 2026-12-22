@@ -1,0 +1,41 @@
+{
+  "provider": "QuickBooks Payroll (recreated payroll summary)",
+  "files": [
+    "05_quickbooks_style_payroll_summary.xlsx"
+  ],
+  "expected_values": {
+    "gross": "19867.10",
+    "ee.fit": "2094.43",
+    "ee.ss": "1231.76",
+    "ee.medicare": "288.07",
+    "ee.sit": "725.13",
+    "ee.k401": "663.59",
+    "net": "14779.12",
+    "er.ss": "1231.76",
+    "er.medicare": "288.07",
+    "er.futa": "119.20",
+    "er.suta": "675.49",
+    "er.k401": "383.65",
+    "ee.other.health_insurance": "85.00"
+  },
+  "bank": [
+    {
+      "date": "2026-12-18",
+      "description": "PAYROLL NET PAY",
+      "amount": "-14779.12",
+      "kind": "net"
+    },
+    {
+      "date": "2026-12-18",
+      "description": "PAYROLL TAX IMPOUND",
+      "amount": "-6653.91",
+      "kind": "tax_all"
+    },
+    {
+      "date": "2026-12-22",
+      "description": "401K CONTRIBUTION",
+      "amount": "-663.59",
+      "kind": "k401"
+    }
+  ]
+}

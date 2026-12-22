@@ -1,0 +1,44 @@
+{
+  "provider": "Rippling (recreated payroll register)",
+  "files": [
+    "06_rippling_style_payroll_register.xlsx"
+  ],
+  "expected_values": {
+    "gross": "44944.07",
+    "ee.fit": "4889.91",
+    "ee.ss": "2786.53",
+    "ee.medicare": "651.69",
+    "ee.sit": "1692.57",
+    "ee.k401": "1086.52",
+    "net": "32596.48",
+    "reimb": "244.00",
+    "er.ss": "2786.53",
+    "er.medicare": "651.69",
+    "er.futa": "269.66",
+    "er.suta": "1528.10",
+    "er.k401": "705.15",
+    "ee.sdi": "494.37",
+    "er.ett": "44.93",
+    "ee.other.health_insurance": "990.00"
+  },
+  "bank": [
+    {
+      "date": "2026-12-18",
+      "description": "PAYROLL NET PAY",
+      "amount": "-32596.48",
+      "kind": "net"
+    },
+    {
+      "date": "2026-12-18",
+      "description": "PAYROLL TAX IMPOUND",
+      "amount": "-15795.98",
+      "kind": "tax_all"
+    },
+    {
+      "date": "2026-12-22",
+      "description": "401K CONTRIBUTION",
+      "amount": "-1086.52",
+      "kind": "k401"
+    }
+  ]
+}

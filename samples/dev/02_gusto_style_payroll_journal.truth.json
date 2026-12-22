@@ -1,0 +1,44 @@
+{
+  "provider": "Gusto (recreated payroll journal)",
+  "files": [
+    "02_gusto_style_payroll_journal.csv",
+    "02_gusto_style_payroll_journal.xlsx"
+  ],
+  "expected_values": {
+    "gross": "27948.25",
+    "ee.fit": "2821.31",
+    "ee.ss": "1732.79",
+    "ee.medicare": "405.26",
+    "ee.sit": "1061.91",
+    "ee.k401": "1262.64",
+    "net": "19731.91",
+    "er.ss": "1732.79",
+    "er.medicare": "405.26",
+    "er.futa": "167.69",
+    "er.suta": "950.23",
+    "er.k401": "727.93",
+    "ee.sdi": "307.43",
+    "er.ett": "27.95",
+    "ee.other.health_insurance": "625.00"
+  },
+  "bank": [
+    {
+      "date": "2026-12-18",
+      "description": "PAYROLL NET PAY",
+      "amount": "-19731.91",
+      "kind": "net"
+    },
+    {
+      "date": "2026-12-18",
+      "description": "PAYROLL TAX IMPOUND",
+      "amount": "-9612.62",
+      "kind": "tax_all"
+    },
+    {
+      "date": "2026-12-22",
+      "description": "401K CONTRIBUTION",
+      "amount": "-1990.57",
+      "kind": "k401_match"
+    }
+  ]
+}

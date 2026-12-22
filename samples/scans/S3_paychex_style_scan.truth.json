@@ -1,0 +1,41 @@
+{
+  "provider": "Scan of the Paychex-style journal (simulated)",
+  "files": [
+    "S3_paychex_style_scan.pdf"
+  ],
+  "expected_values": {
+    "gross": "59351.27",
+    "ee.fit": "8013.68",
+    "ee.ss": "3679.78",
+    "ee.medicare": "860.60",
+    "ee.sit": "1932.53",
+    "ee.k401": "1867.35",
+    "net": "42082.33",
+    "er.ss": "3679.78",
+    "er.medicare": "860.60",
+    "er.futa": "356.10",
+    "er.suta": "2017.95",
+    "er.k401": "1399.40",
+    "ee.other.health_insurance": "915.00"
+  },
+  "bank": [
+    {
+      "date": "2026-12-18",
+      "description": "PAYROLL NET PAY",
+      "amount": "-42082.33",
+      "kind": "net"
+    },
+    {
+      "date": "2026-12-18",
+      "description": "PAYROLL TAX IMPOUND",
+      "amount": "-21401.02",
+      "kind": "tax_all"
+    },
+    {
+      "date": "2026-12-22",
+      "description": "401K CONTRIBUTION",
+      "amount": "-3266.75",
+      "kind": "k401_match"
+    }
+  ]
+}
